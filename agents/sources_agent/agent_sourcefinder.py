@@ -14,18 +14,20 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from tools.markdown_tools import read_markdown, write_markdown
 
-PROMPT = (
-    "Lies mit read_markdown die Datei "
-    "'skills/source_keywords.md'. Finde 20 passende Quellen für Cybergothicnews. "
-    "Als Hilfe kannst du diejenigen Stichwörter unter der Überschrift 'einschließen' in 'sources_agent/skills/source_keywords.md' "
-    "verwenden. Die Stichwörter unter der Überschrift 'ausschließen' berücksichtigst du ausdrücklich nicht.   "
-    "Ordne dein Ergebnis nach den Kategorien unter der Überschrift 'Kategorien'. Schreibe das Ergebnis in die Datei 'results/sources.md"
-)
+
+
 
 # PROMPT = (
 #     "Gib auf der Konsole aus, in welchem Verzeichnis du arbeitest. Lies dann mit read_markdown die Datei "
 #     "'skills/source_keywords.md' (gib zunächst den vollständigen Pfad aus) und gib das Ergenis auf der Konsole aus."
 # )
+
+PROMPT = (
+    Path(__file__).resolve().parent
+
+    / "skills"
+    / "intitialprompt.md"
+).read_text(encoding="utf-8")
 
 SYSTEM_PROMPT = (
     Path(__file__).resolve().parent
