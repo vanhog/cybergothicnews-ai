@@ -17,9 +17,9 @@ from tools.markdown_tools import read_markdown, write_markdown
 PROMPT = (
     "Lies mit read_markdown die Datei "
     "'skills/source_keywords.md'. Finde 20 passende Quellen für Cybergothicnews. "
-    "Als Hilfe kannst du diejenigen Stichwörter in 'sources_agent/skills/source_keywords.md' "
-    "verwenden, die mit einem '-' gekennzeichnet sind. Solche mit einem '*' am Anfang schließt du "
-    "aus.  Schreibe das Ergebnis in die Datei 'results/sources.md"
+    "Als Hilfe kannst du diejenigen Stichwörter unter der Überschrift 'einschließen' in 'sources_agent/skills/source_keywords.md' "
+    "verwenden. Die Stichwörter unter der Überschrift 'ausschließen' berücksichtigst du ausdrücklich nicht.   "
+    "Ordne dein Ergebnis nach den Kategorien unter der Überschrift 'Kategorien'. Schreibe das Ergebnis in die Datei 'results/sources.md"
 )
 
 # PROMPT = (
