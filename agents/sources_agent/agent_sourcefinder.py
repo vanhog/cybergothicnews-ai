@@ -26,7 +26,7 @@ PROMPT = (
     Path(__file__).resolve().parent
 
     / "skills"
-    / "intitialprompt.md"
+    / "initialprompt.md"
 ).read_text(encoding="utf-8")
 
 SYSTEM_PROMPT = (

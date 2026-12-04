@@ -1,147 +1,120 @@
 # Quellen für Cybergothicnews
 
-**Umfang:** 100 Quellen, nach den vorgegebenen Kategorien gruppiert. Die Auswahl priorisiert die deutsche elektronische Gothic-, Dark-Electro-, EBM-, Industrial- und Futurepop-Szene; internationale Quellen sind dort ergänzt, wo sie für deutsche Veröffentlichungen, Tourneen oder Szeneentwicklungen relevant sind. Für den Recherche-Agenten: zuerst Neuigkeiten, Konzert-/Festivalankündigungen, Veröffentlichungen, Line-ups und Personal-/Labelmeldungen prüfen. Bei Social-Media- und Community-Quellen Meldungen möglichst mit einer offiziellen Künstler-, Veranstalter- oder Labelquelle gegenprüfen.
+**Auswahl:** Schwerpunkt auf deutschsprachigem Gothic, EBM, Industrial, Hellelectro, Harshelectro, Darkelectro und Futurepop; internationale Quellen ergänzen die deutsche Szene. Die Liste ist nach redaktionellem Nutzen priorisiert und nach den vorgegebenen Kategorien geordnet. Offizielle Band-, Festival- und Labelseiten eignen sich besonders für Ankündigungen und Primärinformationen; Magazine und Kurator*innen für Einordnung, Rezensionen und Entdeckungen.
 
-## Festivals (15)
+**Hinweis zur Prüfung:** Die Adressen sind als Recherche-Einstiege zusammengestellt, nicht live auf Erreichbarkeit oder aktuelle Veröffentlichungsaktivität geprüft. Bei älteren Festivals und Magazinen vor Nutzung den aktuellen Status kontrollieren. Social-Media-Kanäle sind oft zusätzlich über die verlinkten offiziellen Websites erreichbar.
 
-1. [M'era Luna](https://www.meraluna.de/) — Hildesheimer Festival; Line-up, Zeitplan und Festival-News, besonders für deutsche Dark-Electro-/EBM-Acts.
-2. [Wave-Gotik-Treffen](https://www.wave-gotik-treffen.de/) — Leipzig; Programm, Spielstätten und Szeneankündigungen über viele Subgenres hinweg.
-3. [Amphi Festival](https://amphi-festival.de/) — Köln; zentral für EBM, Synthpop, Industrial und verwandte Acts.
-4. [E-tropolis Festival](https://www.e-tropolis.de/) — Berlin; besonders passend für EBM, Industrial und Dark Electro.
-5. [Nocturnal Culture Night](https://www.nocturnal-culture-night.de/) — Deutzen; Line-up und Neuigkeiten eines wichtigen Szene-Festivals.
-6. [Plage Noire](https://www.plage-noire.de/) — Festival mit Gothic-, Synth- und Dark-Electro-Programm.
-7. [Dark Storm Festival](https://www.darkstormfestival.de/) — Chemnitz; Jahresprogramm und Ankündigungen für die deutsche Szene.
-8. [Castle Rock](https://www.castle-rock.de/) — Mülheim an der Ruhr; Line-up und lokale Festivalmeldungen.
-9. [Dark Dance Treffen](https://www.dark-dance-treffen.de/) — Freiburg; Club-/Festivalprogramm mit regelmäßig relevanten elektronischen Acts.
-10. [Gothic Pogo Festival](https://www.gothic-pogo.com/) — Leipzig; Programm und Nachrichten aus der dunklen Club- und Musikszene.
-11. [Familientreffen](https://www.familientreffen.info/) — EBM-Festival in Deutschland; Line-up und Szeneinformationen.
-12. [Out of Line Weekender](https://www.outofline.de/) — Veranstalter-/Labelseite; nach Weekender- und Konzertankündigungen sowie Tourdaten suchen.
-13. [W-Festival](https://www.w-festival.com/) — Internationales Festival mit regelmäßigem Bezug zu Synthpop und elektronischer Gothicmusik.
-14. [ElectriXmas](https://www.electrixmas.com/) — Elektronisches Szene-Festival; Line-up- und Künstlerankündigungen beobachten.
-15. [Kulttempel Oberhausen](https://www.kulttempel.com/) — Club und Veranstaltungsort; Kalender als Ergänzung für deutsche EBM-/Industrial-Gigs und Sonderveranstaltungen.
+## Festivals
 
-## Online- und Offline-Magazine (20)
+1. [Wave-Gotik-Treffen](https://www.wave-gotik-treffen.de/) — Leipzig; zentraler Szenetermin, Line-up, Rahmenprogramm und Veranstaltungsnews.
+2. [M'era Luna](https://www.meraluna.de/) — großes deutsches Festival; Line-up, Interviews, Szene-Trends und Festivalberichterstattung.
+3. [Amphi Festival](https://www.amphi-festival.de/) — Köln; besonders relevant für EBM, Electro, Futurepop und Gothic.
+4. [E-tropolis Festival](https://www.e-tropolis.de/) — Berlin; starker Fokus auf elektronische Gothic-, Industrial- und EBM-Acts.
+5. [Nocturnal Culture Night](https://www.ncn-festival.de/) — Deutzen; Club- und Festivalprogramm mit Darkwave- und Elektronikbezug.
+6. [Dark Munich Festival](https://www.dark-munich-festival.de/) — München; regionale Veranstaltungs- und Line-up-News.
+7. [Plage Noire](https://www.plage-noire.de/) — deutsches Indoor-Festival; Gothic- und alternative Acts sowie Szeneberichte.
+8. [Stella Nomine Festival](https://www.stella-nomine-festival.de/) — Torgau; Darkwave-, Post-Punk- und verwandte Acts.
+9. [Maschinenfest](https://www.maschinenfest.de/) — Industrial- und experimentelle Elektronik; geeignet für Nischen- und Underground-News.
+10. [Forms of Hands](https://www.formsofhands.de/) — deutsches Treffen/Festival mit Schwerpunkt auf Industrial und elektronischer Avantgarde.
+11. [Out of Line Weekender](https://www.outofline.de/) — Veranstalter- und Labelumfeld mit relevanten Konzerten und Festival-News; Veranstaltungstermine gegenprüfen.
+12. [Autumn Moon Festival](https://www.autumn-moon.de/) — Hameln; als Archiv bzw. für frühere Line-ups und Szenehistorie nützlich, Status prüfen.
+13. [Blackfield Festival](https://www.blackfield-festival.de/) — frühere Festivalquelle; vor allem für Archiv- und Rückblickrecherche, aktuellen Betrieb nicht voraussetzen.
+14. [Castle Party](https://castleparty.com/) — Polen; internationaler Gothic-Festivalblick und relevante Acts aus dem europäischen Raum.
+15. [Infest](https://www.infestuk.com/) — britisches EBM-/Industrial-Festival; gute Ergänzung für internationale elektronische Szene-News.
 
-16. [Sonic Seducer](https://sonic-seducer.de/) — Deutsches Musikmagazin; Rezensionen, Interviews, News und Festivalberichte.
-17. [Orkus!](https://orkus.de/) — Deutsches Magazin für Gothic und Dark Music; Interviews, Szene-News und Veröffentlichungen.
-18. [Legacy](https://www.legacy.de/) — Print- und Online-Magazin; nach Industrial-, Gothic- und elektronischen Szene-Beiträgen filtern.
-19. [Gothic Magazine](https://www.gothic-magazine.de/) — Deutsches Gothic-Magazin; Interviews, Musik- und Veranstaltungsthemen.
-20. [Dark Spy](https://www.dark-spy.com/) — Szeneportal/Magazin; Konzert-, Festival- und Musikmeldungen.
-21. [Amboss-Mag](https://www.amboss-mag.de/) — Online-Magazin; Rezensionen und Nachrichten aus Gothic, Industrial und verwandten Genres.
-22. [Reflections of Darkness](https://www.reflectionsofdarkness.com/) — Musikmagazin mit Konzertberichten, Interviews und Albumkritiken, auch zu deutschen Acts.
-23. [Side-Line](https://www.side-line.com/) — Internationales Magazin für Industrial, EBM und elektronische Musik; gut für Label- und Release-News.
-24. [ReGen Magazine](https://regenmag.com/) — Schwerpunkt Industrial, EBM und elektronische Alternative; News und Interviews.
-25. [Peek-A-Boo Music Magazine](https://www.peek-a-boo-magazine.be/) — Internationales Online-Magazin; Reviews, Interviews und Szene-News.
-26. [Brutal Resonance](https://www.brutalresonance.com/) — Elektronische und dunkle Musik; Rezensionen und Interviews.
-27. [Gothic.at](https://www.gothic.at/) — Österreichisches Gothic-Portal; Musik- und Veranstaltungshinweise mit DACH-Bezug.
-28. [Musikreviews.de](https://www.musikreviews.de/) — Rezensionen und Musikmeldungen; für Industrial-/Gothic-Veröffentlichungen gezielt durchsuchen.
-29. [Black Magazine](https://www.blackmagazin.de/) — Magazin für dunkle Musik und Kultur; Interviews und Veröffentlichungen beobachten.
-30. [Musikexpress](https://www.musikexpress.de/) — Überregionales Musikmagazin; relevant für größere Acts, Branchenmeldungen und Crossover.
-31. [VISIONS](https://www.visions.de/) — Deutsches Musikmagazin; gelegentliche Berichte zu Industrial-/Dark-Wave-Acts und Tourneen.
-32. [Laut.de](https://www.laut.de/) — Musikportal; Künstlerprofile, Rezensionen und Nachrichten als ergänzende Quelle.
-33. [metal.de](https://www.metal.de/) — Deutsches Magazin; besonders für Industrial-/Gothic-Metal-Crossover und Festivalberichte.
-34. [The Gothic Guide](https://www.thegothicguide.com/) — Internationales Szeneportal; Veranstaltungshinweise und Berichte als ergänzende DACH-Recherche.
-35. [Dark Entries](https://www.darkentries.be/) — Musikportal mit dunkler elektronischer Musik im Spektrum; Rezensionen und Neuigkeiten.
+## Online- und Offline-Magazine
 
-<<<<<<< HEAD
-## Künstler\*innen und Bands
-=======
-## Künstler*innen und Bands (30)
->>>>>>> af28a30 (Cleanup)
+16. [Sonic Seducer](https://www.sonic-seducer.de/) — deutsches Gothic- und Alternative-Magazin; Interviews, Rezensionen, Tour- und Festivalnews.
+17. [Orkus!](https://www.orkus1.com/) — deutsches Magazin zu Gothic, Darkwave und verwandten Szenen; Künstler*innenporträts und Neuigkeiten.
+18. [Bodystyler](https://www.bodystyler.com/) — Schwerpunkt auf EBM, Industrial und elektronischer Szene; Releases und Interviews.
+19. [Reflections of Darkness](https://www.reflectionsofdarkness.com/) — Konzertberichte, Interviews und Reviews, auch zu deutschen Acts.
+20. [Side-Line](https://www.side-line.com/) — internationales Elektronik-, Industrial- und Dark-Music-Medium; gut für Label- und Release-News.
+21. [Peek-A-Boo Music Magazine](https://www.peek-a-boo-magazine.be/) — Darkwave, EBM, Industrial und Post-Punk; internationale Entdeckungen.
+22. [Gothic.at](https://www.gothic.at/) — österreichisches Gothic-Portal und Community; Szenehinweise und Veranstaltungskontext.
+23. [Schwarzes Bayern](https://www.schwarzesbayern.de/) — regionale Szeneberichterstattung, Konzertberichte und Veranstaltungstipps.
+24. [Amboss-Mag](https://www.amboss-mag.de/) — Gothic- und Metal-Magazin; Interviews, Rezensionen und Konzertberichte.
+25. [Terrorverlag](https://www.terrorverlag.com/) — deutschsprachiges Musikmagazin mit Reviews und Interviews aus dunklen/alternativen Genres.
+26. [Dark-News.de](https://www.dark-news.de/) — deutschsprachige Szene-News, Releases und Veranstaltungsmeldungen.
+27. [Gothic Magazine](https://www.gothic-magazine.de/) — Magazin und Onlinebeiträge zu Gothic-Kultur und Musik.
+28. [Medienkonverter](https://www.medienkonverter.de/) — Reviews, Interviews und Nachrichten aus elektronischen und dunklen Musiksparten.
+29. [Monkeypress](https://monkeypress.com/) — unabhängiges Musikmedium; Reviews und Interviews, darunter Darkwave und elektronische Acts.
+30. [Electrozombies](https://electrozombies.com/) — elektronischer Musikblog mit Synth-, Darkwave- und verwandten Themen.
+31. [Gothic Empire](https://www.gothic-empire.de/) — deutschsprachiges Gothic-Portal; Musik- und Szenethemen.
+32. [Zillo](https://www.zillo.de/) — traditionsreiches deutsches Musikmagazin/Portal; für Gothic-Szene und Archivkontext relevant.
+33. [Nonpop](https://www.nonpop.de/) — unabhängiges deutschsprachiges Magazin zu experimenteller und dunkler Musik.
+34. [Musikreviews.de](https://www.musikreviews.de/) — deutschsprachige Rezensionen und Interviews; Suche nach Industrial-, EBM- und Darkwave-Veröffentlichungen.
+35. [Dark Music World](https://www.darkmusicworld.de/) — deutschsprachige Berichte und Reviews aus der dunklen Musikszene.
+36. [Music Waves](https://www.musicwaves.fr/) — französischsprachiges Musikmedium; ergänzende internationale Reviews und Interviews.
+37. [Gothic Pogo](https://www.gothicpogo.com/) — Szene- und Clubkultur, besonders für Underground, Post-Punk und dunkle Elektronik.
+38. [Darkscene](https://www.darkscene.at/) — österreichisches Musikmagazin; ergänzende Rezensionen und Konzertberichte.
+39. [Electronic Beats](https://www.electronicbeats.net/) — elektronisches Musikmagazin; breiter als Gothic, nützlich für elektronische Trends und Künstler*innenkontext.
+40. [Legacy](https://www.legacy.de/) — deutsches Magazin für dunkle und alternative Musik; Interviews, Reviews und Szenemeldungen.
 
-36. [Project Pitchfork](https://www.project-pitchfork.eu/) — Deutsche Electro-Industrial-Band; Touren, Releases und offizielle Neuigkeiten.
-37. [Blutengel](https://www.blutengel.de/) — Deutsche Dark-Electro-/Futurepop-Band; Veröffentlichungen, Tourdaten und Video-News.
-38. [And One](https://www.andone.de/) — Deutsche Synthpop-/EBM-Band; Konzert- und Release-Ankündigungen.
-39. [Solar Fake](https://www.solarfake.de/) — Deutsches Futurepop-/Synthpop-Projekt; Touren, Singles und Albumnews.
-40. [In Strict Confidence](https://www.instrictconfidence.com/) — Deutsche Electro-Industrial-Band; Releases, Auftritte und Bandmeldungen.
-41. [Diary of Dreams](https://www.diaryofdreams.de/) — Deutsche Dark-Wave-Band mit elektronischem Bezug; Tour- und Albumneuigkeiten.
-42. [Das Ich](https://www.dasich.de/) — Deutsche Electro-/Gothic-Band; offizielle Ankündigungen und Live-Aktivitäten.
-43. [Funker Vogt](https://www.funker-vogt.com/) — Deutsche EBM-/Electro-Industrial-Band; Veröffentlichungen und Tourdaten.
-44. [Rotersand](https://www.rotersand.net/) — Deutsches Futurepop-/EBM-Projekt; Releases, Remixe und Konzerte.
-45. [Neuroticfish](https://www.neuroticfish.com/) — Deutsches Synthpop-/Futurepop-Projekt; Musik- und Live-News.
-46. [Agonoize](https://www.agonoize.de/) — Deutsche Harsh-Electro-Band; Singles, Alben und Konzertankündigungen.
-47. [X-RX](https://www.x-rx.de/) — Deutsches Aggrotech-/Harsh-Electro-Projekt; Releases und Auftritte.
-48. [Centhron](https://www.centhron.de/) — Deutsches Dark-Electro-/Aggrotech-Projekt; Neuigkeiten und Tourdaten.
-49. [[:Wumpscut:](https://www.wumpscut.com/)] — Deutsches Dark-Electro-Projekt; Veröffentlichungs- und Projektmeldungen.
-50. [Combichrist](https://www.combichrist.com/) — Internationales Aggrotech-/Industrial-Projekt mit starkem deutschen Live-Bezug; Tour- und Release-News.
-51. [Covenant](https://www.covenant.se/) — Schwedische EBM-/Futurepop-Band; relevant für DACH-Tourneen und Szeneentwicklungen.
-52. [VNV Nation](https://www.vnvnation.com/) — Futurepop-Projekt mit regelmäßigem Deutschland-Bezug; Tour- und Veröffentlichungs-News.
-53. [Eisfabrik](https://www.eisfabrik.com/) — Deutsches Futurepop-/Synthpop-Projekt; Singles und Live-Ankündigungen.
-54. [Frozen Plasma](https://www.frozenplasma.com/) — Deutsches Futurepop-Projekt; Releases und Konzertmeldungen.
-55. [[:SITD:](https://www.sitd.de/)] — Deutsche Electro-Industrial-Band; Veröffentlichungen und Touren.
-56. [Diorama](https://www.diorama-music.com/) — Deutsche Electro-/Dark-Wave-Band; Album-, Konzert- und Video-News.
-57. [Klangstabil](https://www.klangstabil.com/) — Deutsches elektronisches Projekt zwischen Industrial und experimenteller Musik; Releases und Auftritte.
-58. [Der Eremit](https://www.der-eremit.de/) — Deutsches Dark-Electro-Projekt; Musik- und Konzertneuigkeiten.
-59. [Welle: Erdball](https://www.welle-erdball.de/) — Deutsches elektronisches Musikprojekt; Veröffentlichungen, Touren und Medienmeldungen.
-60. [Die Krupps](https://www.diekrupps.com/) — Deutsche EBM-/Industrial-Pioniere; Tour- und Release-Informationen.
-61. [Nitzer Ebb](https://www.nitzerebb.com/) — EBM-Pioniere mit Deutschland-Bezug; Reunion-, Tour- und Veröffentlichungsnews.
-62. [KMFDM](https://www.kmfdm.net/) — Industrial-Band mit deutschen Wurzeln; Touren und Szene- bzw. Release-News.
-63. [The Crüxshadows](https://www.cruxshadows.com/) — Darkwave-/Electro-Band mit regelmäßigen DACH-Auftritten; Tour- und Musikmeldungen.
-64. [Project K](https://www.project-k.de/) — Deutsches elektronisches Dark-Music-Projekt; offizielle Veröffentlichungs- und Auftrittshinweise.
-65. [Haujobb](https://www.haujobb-music.com/) — Deutsches Electro-Industrial-Projekt; Releases, Live-Aktivitäten und Neuigkeiten.
+## Künstler*innen und Bands
 
-## Labels (20)
+41. [Project Pitchfork](https://www.project-pitchfork.eu/) — deutsche Electro-Industrial-Größe; offizielle Releases, Tourdaten und Bandnews.
+42. [:Wumpscut:](https://www.wumpscut.com/) — prägender deutscher Hellelectro-/Darkelectro-Act; Veröffentlichungen und Archivinformationen.
+43. [Hocico](https://www.hocico.com/) — international relevanter Aggrotech-/Darkelectro-Act; Releases, Touren und Interviews.
+44. [Suicide Commando](https://www.suicidecommando.be/) — zentrale EBM-/Harshelectro-Quelle; Primärnews zu Musik und Touren.
+45. [Combichrist](https://www.combichrist.com/) — Aggrotech/Industrial; internationale Releases, Tourdaten und Ankündigungen.
+46. [Agonoize](https://www.agonoize.de/) — deutscher Harshelectro-Act; Szene- und Konzertnews.
+47. [Covenant](https://www.covenant.se/) — Futurepop und EBM; europäische Tour- und Releaseinformationen.
+48. [And One](https://www.andone.de/) — deutsche Synthpop-/EBM-Band; Touren, Veröffentlichungen und Bandmeldungen.
+49. [Das Ich](https://www.dasich.de/) — deutsche Dark-Electro-/Avantgarde-Band; Primärquelle für Konzert- und Projektnews.
+50. [Blutengel](https://www.blutengel.de/) — deutscher Futurepop-/Dark-Electro-Act; neue Musik, Touren und Szeneaktivitäten.
+51. [Solar Fake](https://www.solar-fake.de/) — deutscher Synthpop-/Futurepop-Act; Releases, Tourdaten und Interviews.
+52. [Eisfabrik](https://www.eisfabrik.com/) — deutscher Futurepop-/Synthpop-Act; Musik- und Konzertankündigungen.
+53. [Diary of Dreams](https://www.diaryofdreams.de/) — deutsche Darkwave-/Electro-Band; neue Veröffentlichungen und Tourneen.
+54. [Rotersand](https://www.rotersand.net/) — deutsches Futurepop-/EBM-Projekt; Releases und internationale Termine.
+55. [Diorama](https://www.diorama-music.com/) — deutsche Electro-/Darkwave-Band; Primärquelle für Album- und Live-News.
+56. [Seabound](https://www.seabound.de/) — deutsches Futurepop-Projekt; Veröffentlichungs- und Projektmeldungen.
+57. [Funker Vogt](https://www.funker-vogt.com/) — deutsche EBM-/Industrial-Band; Line-up-, Release- und Tournews.
+58. [Centhron](https://www.centhron.de/) — deutscher Harshelectro-/Dark-Electro-Act; aktuelle Musik und Konzerttermine.
+59. [X-RX](https://www.x-rx.de/) — deutscher Aggrotech-/Harshelectro-Act; Releases und Live-Ankündigungen.
+60. [VNV Nation](https://www.vnvnation.com/) — Futurepop; wichtige internationale Quelle für Touren und neue Musik.
+61. [Front 242](https://www.front242.com/) — belgische EBM-Pioniere; relevante Band- und Abschiedstourinformationen.
+62. [Nitzer Ebb](https://www.nitzer-ebb.com/) — EBM-Pioniere; Tour- und Bandmeldungen.
+63. [Mesh](https://www.mesh.co.uk/) — britischer Synthpop-/Futurepop-Act; Releases und Live-News.
+64. [Aesthetic Perfection](https://www.aesthetic-perfection.net/) — Industrial Pop/Dark-Electro; internationale Veröffentlichungen und Touren.
+65. [Lebanon Hanover](https://lebanonhanover.com/) — deutsch-britisches Darkwave-/Post-Punk-Duo; Releases und Konzertnews.
+66. [She Past Away](https://shepastaway.org/) — Darkwave; relevante internationale Tour- und Veröffentlichungshinweise.
+67. [Boy Harsher](https://boyharsher.com/) — Darkwave/Electronic; Releases, Touren und aktuelle Szeneentwicklungen.
+68. [IAMX](https://iamxmusic.com/) — elektronische Darkwave-/Alternative-Musik; Primärmeldungen zu Musik und Touren.
+69. [KMFDM](https://kmfdm.net/) — Industrial; internationale Neuigkeiten und Veröffentlichungen.
+70. [Die Krupps](https://www.die-krupps.de/) — deutsche EBM-/Industrial-Pioniere; Band- und Tournews.
+71. [Sturm Café](https://www.sturm-cafe.com/) — schwedischer Oldschool-EBM; passende internationale Szeneergänzung.
+72. [Klangstabil](https://www.klangstabil.com/) — deutsches Projekt zwischen Industrial und experimenteller Elektronik; Veröffentlichungen und Auftritte.
+73. [Welle: Erdball](https://www.welle-erdball.info/) — deutsches Electro-/Synthpop-Projekt; Musik, Touren und Szeneaktivitäten.
+74. [Samsas Traum](https://www.samsas-traum.net/) — deutsche Dark-/Gothic-Band mit elektronischen Elementen; Projekt- und Konzertmeldungen.
+75. [E-Craft](https://www.e-craft.de/) — deutsches EBM-/Electro-Projekt; Releases und Auftrittsinformationen.
 
-<<<<<<< HEAD
-14. **Out of Line Music** — https://www.outofline.de/ — **Priorität 1**  
-    Wichtiges deutsches Label und Veranstalter im Dark-Electro-/Industrial-Umfeld. Release-Kalender, Signings, Tourankündigungen und Label-Sampler liefern viele verwertbare Hinweise.
-15. **Infacted Recordings** — https://www.infacted-recordings.de/ — **Priorität 1**  
-    Auf elektronische dunkle Musik spezialisiertes deutsches Label. Neue Veröffentlichungen, Wiederveröffentlichungen und Künstler\*innen-Neuzugänge beobachten.
-16. **darkTunes Music Group** — https://www.darktunes.com/ — **Priorität 1**  
-    Label/Vertriebsumfeld für Gothic und elektronische Dark Music. Gut geeignet, um neue Releases und kleinere Szene-Acts zu entdecken.
-17. **RepoRecords** — https://www.repo-records.com/ — **Priorität 2**  
-    Deutscher Anbieter mit Veröffentlichungen aus Gothic und elektronischer Dark Music. Katalog und Neuheiten als ergänzende Release-Quelle nutzen.
-18. **Scanner** — https://www.scanner-records.de/ — **Priorität 2**  
-    Deutsches Label mit langer Verbindung zu elektronischer und industrieller Musik. Katalog- und Neuveröffentlichungen nach relevanten Szene-Acts durchsuchen.
+## Labels
 
-## Influenzer\*innen
-=======
-66. [Out of Line Music](https://www.outofline.de/) — Deutsches Label und Veranstalter; zentrale Quelle für Veröffentlichungen, Signing-News und Tourneen.
-67. [Dependent Records](https://www.dependent.de/) — Deutsches Label für EBM, Industrial und elektronische Alternative; Release-Kalender und Künstler-News.
-68. [Infacted Recordings](https://www.infacted-recordings.com/) — Deutsches Label; Neuigkeiten zu EBM, Futurepop und Dark Electro.
-69. [Dark Dimensions Label Group](https://www.darkdimensions.de/) — Deutscher Labelverbund; Veröffentlichungen und Künstlerankündigungen.
-70. [Trisol Music Group](https://www.trisol.de/) — Deutsches Label mit Gothic-/Industrial-Katalog; Releases und Labelmeldungen.
-71. [Emmo.biz Records](https://www.emmo.biz/) — Label für EBM und elektronische Musik; Neuerscheinungen und Künstlernews.
-72. [Scanner](https://www.scanner.de/) — Deutsches Label/Vertrieb mit elektronischer und alternativer Musik; Katalog- und Release-Updates.
-73. [Pro Noize](https://www.pronoize.de/) — Deutsches Label mit EBM-/Industrial-Bezug; Veröffentlichungen und Künstleraktivitäten.
-74. [DarkTunes Music Group](https://www.darktunes.com/) — Label und Musikplattform; neue Releases, Videos und Signings verfolgen.
-75. [Cold Transmission Music](https://coldtransmissionmusic.com/) — Deutsches Label für Darkwave und elektronische dunkle Musik; Releases und Tour-News.
-76. [Danse Macabre Records](https://www.dansemacabre.de/) — Deutsches Gothic-/Dark-Music-Label; Neuveröffentlichungen und Katalogmeldungen.
-77. [Major Records](https://www.majorrecords.de/) — Deutsches Label mit Synthpop-/Dark-Electro-Bezug; Releases und Künstlernachrichten.
-78. [RepoRecords](https://www.reporecords.com/) — Deutsches Label/Shop im Gothic- und Industrial-Umfeld; Veröffentlichungen und Szenehinweise.
-79. [Alfa Matrix](https://alfamatrix.com/) — Internationales Label für EBM und Industrial; für DACH-Releases und Künstlernews relevant.
-80. [Metropolis Records](https://www.metropolis-records.com/) — Internationales Label mit breitem Industrial-/Gothic-Katalog; Veröffentlichungen und Lizenzmeldungen.
-81. [Memento Materia](https://www.mementomateria.se/) — Label für Synthpop und Futurepop; Künstler- und Release-News mit DACH-Relevanz.
-82. [Infacted Recordings Bandcamp](https://infactedrecordings.bandcamp.com/) — Ergänzender Direktkanal für Vorbestellungen, Veröffentlichungsdaten und digitale Releases.
-83. [Dependent Records Bandcamp](https://dependentrecords.bandcamp.com/) — Direktquelle für neue Alben, Singles und Katalog-Neuauflagen.
-84. [Out of Line Bandcamp](https://outofline.bandcamp.com/) — Direktveröffentlichungen und Release-Metadaten als Ergänzung zur Labelseite.
-85. [Dark Dimensions Bandcamp](https://darkdimensions.bandcamp.com/) — Ergänzende Quelle für Veröffentlichungen aus dem Labelumfeld.
+76. [Out of Line Music](https://www.outofline.de/) — deutsches Label und Veranstalter; besonders ergiebig für neue Electro-, Industrial- und Gothic-Releases.
+77. [Dependent Records](https://www.dependent.de/) — deutsches Label mit EBM-, Futurepop- und Industrial-Katalog; Release- und Künstlernews.
+78. [Infacted Recordings](https://www.infacted.com/) — deutsches Electro-/EBM-Label; Neuerscheinungen und Szene-Acts.
+79. [Alfa Matrix](https://www.alfa-matrix.com/) — belgisches Label mit breitem EBM-, Industrial- und Dark-Electro-Katalog.
+80. [Trisol Music Group](https://www.trisol.de/) — deutsches Label für Gothic, Darkwave und verwandte Musik; Veröffentlichungen und Künstlerinfos.
+81. [Danse Macabre Records](https://www.danse-macabre-records.de/) — deutsches Gothic- und Dark-Music-Label; neue Signings und Releases.
+82. [Repo Records](https://www.repo-records.com/) — deutsches Label/Vertrieb für Gothic, Industrial und EBM.
+83. [Metropolis Records](https://www.metropolis-records.com/) — US-Label mit international relevantem Industrial-, EBM- und Dark-Electro-Katalog.
+84. [Artoffact Records](https://artoffact.com/) — Label für Post-Punk, Industrial und elektronische dunkle Musik.
+85. [Cleopatra Records](https://cleorecs.com/) — internationales Label mit Gothic-, Industrial- und EBM-Veröffentlichungen.
+86. [Dark Dimensions](https://www.darkdimensions.de/) — deutsches Label-/Booking-Umfeld; Acts, Tourneen und Szeneankündigungen.
+87. [Black Rain](https://www.blackrain.de/) — deutsches Label für Industrial und elektronische Musik; Veröffentlichungsnews.
+88. [Hands Productions](https://www.handsproductions.com/) — deutsches Industrial-/Rhythmic-Noise-Label; Underground-Releases und Künstler*innen.
+89. [Galakthorrö](https://www.galakthorro.de/) — deutsches Label für Death Industrial und verwandte dunkle Elektronik.
+90. [Kernkrach](https://www.kernkrach.de/) — deutsches Label für Minimal Synth, Wave und elektronische Underground-Musik.
+91. [Aufnahme + Wiedergabe](https://aufnahmeundwiedergabe.de/) — deutsches Label für Post-Punk, Darkwave und elektronische Szene-Acts.
+92. [Cold Transmission Music](https://coldtransmissionmusic.com/) — Darkwave-, Post-Punk- und Cold-Wave-Veröffentlichungen; internationale Neuentdeckungen.
+93. [Basic Unit Productions](https://basicunitproductions.com/) — Industrial- und Noise-Label; Nischenreleases und Underground-News.
+94. [EK Product](https://www.ekproduct.com/) — französisches Label für EBM und Industrial; ergänzende europäische Releases.
+95. [Mecanica Records](https://mecanica-records.com/) — Label für elektronische Wave-, Synth- und Dark-Underground-Musik.
 
-## Influencer*innen und Szene-Kurator*innen (15)
->>>>>>> af28a30 (Cleanup)
+## Influencer*innen und Szene-Kurator*innen
 
-*In dieser Kategorie sind neben Einzelpersonen auch reichweitenstarke Szene-Kanäle und Kurator*innen aufgenommen, weil sie neue Acts, Releases und Veranstaltungen häufig früh sichtbar machen. Hinweise daraus als Leads behandeln und bei Bedarf offiziell gegenprüfen.*
-
-<<<<<<< HEAD
-**Nutzungshinweis:** Festivals, Bands und Labels sind Primärquellen für eigene Ankündigungen; Magazine liefern Einordnung und Hinweise auf weitere Themen. Bei Social-Media-Posts und Meldungen ohne Primärbeleg Datum, Kontext und gegebenenfalls Veranstalter- oder Labelbestätigung nachprüfen.
-=======
-86. [Sonic Seducer auf YouTube](https://www.youtube.com/@SonicSeducer) — Video-Interviews, Live-Eindrücke und Ankündigungen; mögliche frühe Leads zu Releases.
-87. [Orkus! auf YouTube](https://www.youtube.com/@OrkusMagazin) — Interviews und Musikvideos aus der Gothic-Szene beobachten.
-88. [M'era Luna auf YouTube](https://www.youtube.com/@meralunafestival) — Festival-Interviews, Mitschnitte und Line-up-Impulse.
-89. [Amphi Festival auf YouTube](https://www.youtube.com/@AmphiFestival) — Künstlerinterviews und Festivalmaterial mit Bezug zu elektronischer Gothicmusik.
-90. [E-tropolis Festival auf YouTube](https://www.youtube.com/@EtropolisFestival) — Festival- und Künstlercontent; Hinweise auf Programm und Szeneakteure.
-91. [Out of Line Music auf YouTube](https://www.youtube.com/@OutOfLineMusic) — Label- und Künstlerkanal; Videos, Premieren und Release-Ankündigungen.
-92. [DarkTunes Music Group auf YouTube](https://www.youtube.com/@DarkTunesMusicGroup) — Neue Clips und Veröffentlichungen aus Dark Electro und Industrial.
-93. [Sonic Seducer auf Instagram](https://www.instagram.com/sonicseducer/) — Kurzmeldungen, Interviews und Szenehinweise.
-94. [Orkus! auf Instagram](https://www.instagram.com/orkus_magazin/) — Magazin- und Künstlerposts als Recherche-Lead.
-95. [M'era Luna auf Instagram](https://www.instagram.com/meralunafestival/) — Line-up- und Festival-Updates.
-96. [Amphi Festival auf Instagram](https://www.instagram.com/amphifestival/) — Programm- und Künstlerankündigungen.
-97. [E-tropolis Festival auf Instagram](https://www.instagram.com/etropolisfestival/) — Line-up- und Veranstaltungsupdates.
-98. [Out of Line Music auf Instagram](https://www.instagram.com/outoflinemusic/) — Label-News, neue Videos und Tour-Ankündigungen.
-99. [DarkTunes Music Group auf Instagram](https://www.instagram.com/darktunesmusic/) — Releases, Künstlerposts und Clips als Frühsignal.
-100. [Wave-Gotik-Treffen auf Instagram](https://www.instagram.com/wavegotiktreffen/) — Festivalprogramm und Hinweise auf beteiligte Acts.
-
-## Recherchehinweis
-
-Die Liste enthält offizielle Seiten und Social-Kanäle sowie redaktionelle Medien. Social-Handles, Veranstaltungsseiten und einzelne Projekte können sich ändern; vor Veröffentlichung den aktuellen Status und das Veröffentlichungsdatum prüfen. Für belastbare Meldungen möglichst eine zweite Quelle heranziehen, bevorzugt offizielle Band-/Label-/Veranstalterseiten oder direkte Statements.
->>>>>>> af28a30 (Cleanup)
+96. [Radio Schwarze Welle](https://www.schwarze-welle.de/) — Szene-Radio und Community; Sendungen, DJ-Auswahl und Hinweise auf neue Acts beobachten.
+97. [Dark Radio](https://www.darkradio.de/) — Dark-Music-Radio als Entdeckungsquelle für neue Tracks und Szene-Themen; Aktivität prüfen.
+98. [Radio Caprice](https://radio-caprice.com/) — Genre-Radiostreams, darunter EBM- und verwandte Richtungen; gut zur Beobachtung von Genre-Nachbarschaften.
+99. [Dunkle Welle](https://www.dunklewelle.de/) — Radio-/Kurator*innen-Einstieg für dunkle Musik; Programm und aktuelle Präsenz gegenprüfen.
+100. [Gothic Pogo](https://www.gothicpogo.com/) — Community- und Clubkultur-Kurator; geeignet, um Underground-Acts und Szene-Diskurse zu entdecken.
